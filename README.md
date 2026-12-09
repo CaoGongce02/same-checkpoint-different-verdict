@@ -36,13 +36,14 @@ shown forgotten.
 | `forget_verdict/` | the evaluator, its README, and the names of TOFU's 20 forget-10 authors |
 | `data/tofu_llama32_1b/` | official evaluator outputs: the released retain model (reference), 8 released and 390 public unlearned checkpoints; `verdicts_forget10.json` holds the paper's verdict for each |
 | `results/` | the analysis results behind the paper's numbers, one JSON file per analysis (see below) |
-| `figures/` | Figure 1 (draw.io source) and the scripts that draw Figures 2 and 3 from `results/` |
+| `figures/` | the three figures and the scripts that draw them from `results/` |
 | `tests/` | reproduction tests for the evaluator |
 
 ## Where each result comes from
 
 | paper | file in `results/` |
 |---|---|
+| Figure 1; the released checkpoints at every size from 2 to 20 authors | `size_curve.json` |
 | Figure 2; the public record at five sizes | `public_record_size.json` |
 | Table 2; size against difficulty | `three_way_extensions.json` (Llama-3.2-1B), `three_way_l2_methods.json` (Llama-2-7B) |
 | Table 3; the whole metric suite | `suite_burden.json`, `suite3_burden.json` |
