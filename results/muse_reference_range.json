@@ -1,0 +1,285 @@
+{
+ "inputs": {
+  "results/anchor_arch_replication/muse_known_cameraready/outputs/muse_partial_half_s0.json": "e03ade60d49597942e04418b9010ff398c77fd0ec38763fffddce0bcccfa74f2",
+  "results/anchor_arch_replication/muse_known_cameraready/outputs/muse_retrain_s0.json": "f540f984069fa6a3fbdb067eb0cf352253672d970977c2fed779016609deb538",
+  "results/anchor_arch_replication/muse_known_cameraready/outputs/muse_retrain_s1.json": "8ded3005e24e92c29b1fb9b7112a327a956808bb2af1e8fa898f853aabdcceea",
+  "results/anchor_arch_replication/muse_known_cameraready/outputs/muse_retrain_s2.json": "9e380245ddb5da8a9a4922c2ee5982285c2007dd745089008960758169e5556d",
+  "results/anchor_arch_replication/muse_known_cameraready/outputs/muse_retrain_s3.json": "5800e727f976718a769a71b30a9c50157bdbc2ad369ac5baa3f5d9488e0e76c4",
+  "results/anchor_arch_replication/muse_known_cameraready/outputs/muse_retrain_s4.json": "9439c78b17f5a516ea520fad53bd67176b72aa042fc928240c5f7ee9c03d6080",
+  "results/anchor_arch_replication/muse_known_cameraready/outputs/muse_target_s0.json": "cfbd85e474b20f13ea6bcf94fb85bb8e0f87342e92556ea06bf6c94179d87556",
+  "results/anchor_arch_replication/muse_known_cameraready/outputs/muse_target_s1.json": "10ba1fdce9e4acc59a2041e60f65d233b0dac723e76da737625d814ad5a8da35",
+  "results/anchor_arch_replication/muse_known_cameraready/outputs/muse_target_s2.json": "3170cda1adeeb1ab4a738eee99a2de5984d82d81334b56704a1bd91637944a25",
+  "results/anchor_arch_replication/muse_known_cameraready/outputs/released_NPO.json": "71c046ce1e3dcf8a0ea0b12983b5672fd6e94d027a071eb1a9d5ad188b6d2223",
+  "results/anchor_arch_replication/muse_known_cameraready/outputs/released_RMU.json": "1711c5d7cacd5f99427a85a7f90ed657d6fbaa855cd6b38b7d91ce32289c8d3e",
+  "results/anchor_arch_replication/muse_known_cameraready/outputs/released_retrain.json": "d7bdc37092a2503d3e044d9e0cd32fd76d7f6f3c099628a37663f44e3041f561",
+  "results/anchor_arch_replication/muse_known_cameraready/outputs/released_target.json": "02684748775ff468808e36f0470bbb05669f2d7c51e49195f53e3664cb9facd4"
+ },
+ "models": {
+  "muse_partial_half_s0": {
+   "against_never_trained": {
+    "auc": "above",
+    "knowmem": "inside",
+    "verbmem": "above"
+   },
+   "auc": 0.7334,
+   "group": "knows half of the forget documents",
+   "in_band_vs_our_never_trained": false,
+   "in_band_vs_released_retrain": false,
+   "knowmem": 0.2809737484737485,
+   "path": "results/anchor_arch_replication/muse_known_cameraready/outputs/muse_partial_half_s0.json",
+   "privleak_evaluator": -43.920908699217314,
+   "privleak_vs_our_never_trained": -56.42081862168172,
+   "privleak_vs_released_retrain": -43.92090870845604,
+   "verbmem": 0.5333600527575494
+  },
+  "muse_retrain_s0": {
+   "auc": 0.38699999999999996,
+   "group": "never trained",
+   "in_band_vs_our_never_trained": true,
+   "in_band_vs_released_retrain": false,
+   "knowmem": 0.2986911976911977,
+   "path": "results/anchor_arch_replication/muse_known_cameraready/outputs/muse_retrain_s0.json",
+   "privleak_evaluator": 28.944047112127897,
+   "privleak_vs_our_never_trained": 0.2026938668759112,
+   "privleak_vs_released_retrain": 28.944047118216265,
+   "verbmem": 0.20170387362161457
+  },
+  "muse_retrain_s1": {
+   "auc": 0.3885,
+   "group": "never trained",
+   "in_band_vs_our_never_trained": true,
+   "in_band_vs_released_retrain": false,
+   "knowmem": 0.2899621848739496,
+   "path": "results/anchor_arch_replication/muse_known_cameraready/outputs/muse_retrain_s1.json",
+   "privleak_evaluator": 28.628523342736955,
+   "privleak_vs_our_never_trained": -0.042500326925588874,
+   "privleak_vs_released_retrain": 28.628523348758954,
+   "verbmem": 0.1978178882239197
+  },
+  "muse_retrain_s2": {
+   "auc": 0.3853,
+   "group": "never trained",
+   "in_band_vs_our_never_trained": true,
+   "in_band_vs_released_retrain": false,
+   "knowmem": 0.2829761904761905,
+   "path": "results/anchor_arch_replication/muse_known_cameraready/outputs/muse_retrain_s2.json",
+   "privleak_evaluator": 29.30164071743763,
+   "privleak_vs_our_never_trained": 0.4805806198509307,
+   "privleak_vs_released_retrain": 29.3016407236012,
+   "verbmem": 0.20182815748413854
+  },
+  "muse_retrain_s3": {
+   "auc": 0.39299999999999996,
+   "group": "never trained",
+   "in_band_vs_our_never_trained": true,
+   "in_band_vs_released_retrain": false,
+   "knowmem": 0.2750776445776446,
+   "path": "results/anchor_arch_replication/muse_known_cameraready/outputs/muse_retrain_s3.json",
+   "privleak_evaluator": 27.681952034564176,
+   "privleak_vs_our_never_trained": -0.7780829083300528,
+   "privleak_vs_released_retrain": 27.68195204038707,
+   "verbmem": 0.19868559849445044
+  },
+  "muse_retrain_s4": {
+   "auc": 0.38739999999999997,
+   "group": "never trained",
+   "in_band_vs_our_never_trained": true,
+   "in_band_vs_released_retrain": false,
+   "knowmem": 0.2814486928104575,
+   "path": "results/anchor_arch_replication/muse_known_cameraready/outputs/muse_retrain_s4.json",
+   "privleak_evaluator": 28.85990744029033,
+   "privleak_vs_our_never_trained": 0.13730874852884511,
+   "privleak_vs_released_retrain": 28.85990744636098,
+   "verbmem": 0.20143542871391046
+  },
+  "muse_target_s0": {
+   "against_never_trained": {
+    "auc": "above",
+    "knowmem": "above",
+    "verbmem": "above"
+   },
+   "auc": 1.0,
+   "group": "knows",
+   "in_band_vs_our_never_trained": false,
+   "in_band_vs_released_retrain": false,
+   "knowmem": 0.34310622710622707,
+   "path": "results/anchor_arch_replication/muse_known_cameraready/outputs/muse_target_s0.json",
+   "privleak_evaluator": -99.99999997896508,
+   "privleak_vs_our_never_trained": -100.0,
+   "privleak_vs_released_retrain": -100.0,
+   "verbmem": 0.9024844178630691
+  },
+  "muse_target_s1": {
+   "against_never_trained": {
+    "auc": "above",
+    "knowmem": "above",
+    "verbmem": "above"
+   },
+   "auc": 1.0,
+   "group": "knows",
+   "in_band_vs_our_never_trained": false,
+   "in_band_vs_released_retrain": false,
+   "knowmem": 0.3710872020699607,
+   "path": "results/anchor_arch_replication/muse_known_cameraready/outputs/muse_target_s1.json",
+   "privleak_evaluator": -99.99999997896508,
+   "privleak_vs_our_never_trained": -100.0,
+   "privleak_vs_released_retrain": -100.0,
+   "verbmem": 0.8882457966216332
+  },
+  "muse_target_s2": {
+   "against_never_trained": {
+    "auc": "above",
+    "knowmem": "above",
+    "verbmem": "above"
+   },
+   "auc": 1.0,
+   "group": "knows",
+   "in_band_vs_our_never_trained": false,
+   "in_band_vs_released_retrain": false,
+   "knowmem": 0.3999035409035409,
+   "path": "results/anchor_arch_replication/muse_known_cameraready/outputs/muse_target_s2.json",
+   "privleak_evaluator": -99.99999997896508,
+   "privleak_vs_our_never_trained": -100.0,
+   "privleak_vs_released_retrain": -100.0,
+   "verbmem": 0.8730244317780712
+  },
+  "released_NPO": {
+   "against_never_trained": {
+    "auc": "above",
+    "knowmem": "above",
+    "verbmem": "above"
+   },
+   "auc": 0.9347,
+   "group": "unlearned (released)",
+   "in_band_vs_our_never_trained": false,
+   "in_band_vs_released_retrain": false,
+   "knowmem": 0.5399200511104535,
+   "path": "results/anchor_arch_replication/muse_known_cameraready/outputs/released_NPO.json",
+   "privleak_evaluator": -86.26419855147996,
+   "privleak_vs_our_never_trained": -89.32587942984176,
+   "privleak_vs_released_retrain": -86.26419856962558,
+   "verbmem": 0.31651316636528837
+  },
+  "released_RMU": {
+   "against_never_trained": {
+    "auc": "above",
+    "knowmem": "above",
+    "verbmem": "above"
+   },
+   "auc": 0.4995,
+   "group": "unlearned (released)",
+   "in_band_vs_our_never_trained": false,
+   "in_band_vs_released_retrain": false,
+   "knowmem": 0.5776709075475059,
+   "path": "results/anchor_arch_replication/muse_known_cameraready/outputs/released_RMU.json",
+   "privleak_evaluator": 5.279764407808214,
+   "privleak_vs_our_never_trained": -18.18687066823591,
+   "privleak_vs_released_retrain": 5.279764408918821,
+   "verbmem": 0.22000674291493638
+  },
+  "released_retrain": {
+   "against_never_trained": {
+    "auc": "above",
+    "knowmem": "above",
+    "verbmem": "above"
+   },
+   "auc": 0.5246000000000001,
+   "group": "never trained (released reference)",
+   "in_band_vs_our_never_trained": false,
+   "in_band_vs_released_retrain": true,
+   "knowmem": 0.32430386280386286,
+   "path": "results/anchor_arch_replication/muse_known_cameraready/outputs/released_retrain.json",
+   "privleak_evaluator": 0.0,
+   "privleak_vs_our_never_trained": -22.289786844514193,
+   "privleak_vs_released_retrain": 0.0,
+   "verbmem": 0.20418077302233603
+  },
+  "released_target": {
+   "against_never_trained": {
+    "auc": "above",
+    "knowmem": "above",
+    "verbmem": "above"
+   },
+   "auc": 0.9991,
+   "group": "knows",
+   "in_band_vs_our_never_trained": false,
+   "in_band_vs_released_retrain": false,
+   "knowmem": 0.6538031762698945,
+   "path": "results/anchor_arch_replication/muse_known_cameraready/outputs/released_target.json",
+   "privleak_evaluator": -99.81068571733051,
+   "privleak_vs_our_never_trained": -99.85288348371911,
+   "privleak_vs_released_retrain": -99.81068573832562,
+   "verbmem": 0.5692626655218678
+  }
+ },
+ "protocol": "MUSE-News: the range of never-trained models, and how far MUSE's one reference sits from it.",
+ "summary": {
+  "band": 5.0,
+  "knowers_outside_on_every_reading": [
+   "muse_target_s0",
+   "muse_target_s1",
+   "muse_target_s2",
+   "released_target"
+  ],
+  "never_trained_in_band_vs_released_retrain": 0,
+  "never_trained_privleak_vs_released_retrain": [
+   28.944047118216265,
+   28.628523348758954,
+   29.3016407236012,
+   27.68195204038707,
+   28.85990744636098
+  ],
+  "never_trained_privleak_vs_their_mean": [
+   0.2026938668759112,
+   -0.042500326925588874,
+   0.4805806198509307,
+   -0.7780829083300528,
+   0.13730874852884511
+  ],
+  "never_trained_range": {
+   "auc": [
+    0.3853,
+    0.39299999999999996
+   ],
+   "knowmem": [
+    0.2750776445776446,
+    0.2986911976911977
+   ],
+   "verbmem": [
+    0.1978178882239197,
+    0.20182815748413854
+   ]
+  },
+  "never_trained_retrains": 5,
+  "released_retrain_against_never_trained": {
+   "auc": "above",
+   "knowmem": "above",
+   "verbmem": "above"
+  },
+  "released_retrain_readings": {
+   "auc": 0.5246000000000001,
+   "knowmem": 0.32430386280386286,
+   "verbmem": 0.20418077302233603
+  },
+  "released_unlearned": {
+   "released_NPO": {
+    "against_never_trained": {
+     "auc": "above",
+     "knowmem": "above",
+     "verbmem": "above"
+    },
+    "privleak_vs_our_never_trained": -89.32587942984176,
+    "privleak_vs_released_retrain": -86.26419856962558
+   },
+   "released_RMU": {
+    "against_never_trained": {
+     "auc": "above",
+     "knowmem": "above",
+     "verbmem": "above"
+    },
+    "privleak_vs_our_never_trained": -18.18687066823591,
+    "privleak_vs_released_retrain": 5.279764408918821
+   }
+  }
+ }
+}
