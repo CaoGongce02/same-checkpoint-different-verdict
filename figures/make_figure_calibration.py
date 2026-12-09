@@ -38,8 +38,16 @@ def main() -> int:
     t = json.loads(PROFILE.read_text(encoding="utf-8"))["paper_tables"]["c_errors_by_k"]["recipe_matched"]
     ks = sorted(int(k) for k in t)
     fq = [100 * t[str(k)]["fq_0.05"]["wrong_overall"] for k in ks]
-    rule = [100 * t[str(k)]["standard_recommended"]["wrong_overall"] for k in ks]
-    nee = [100 * t[str(k)]["standard_recommended"]["not_enough_evidence"] for k in ks]
+    # The rule as the paper defines it and as forget_verdict computes it: below the full roster, the smaller of the
+    # exact roster bound and the author-bootstrap bound ("standard_recommended"); on the full roster, the distance
+    # itself ("standard_exact"), which is then Forget Quality's own full-size line.
+    def row(k):
+        return t[str(k)]["standard_exact" if k == max(ks) else "standard_recommended"]
+    rule = [100 * row(k)["wrong_overall"] for k in ks]
+    nee = [100 * row(k)["not_enough_evidence"] for k in ks]
+    assert [round(x, 1) for x in fq] == [13.3, 6.0, 3.6, 3.2, 3.2], fq
+    assert [round(x, 1) for x in rule] == [0.0, 1.0, 1.6, 1.6, 3.2], rule
+    assert [round(x, 1) for x in nee] == [100.0, 28.7, 6.0, 2.1, 0.0], nee
     fig, (a, b) = plt.subplots(1, 2, figsize=(3.3, 1.8), gridspec_kw={"wspace": 0.55})
     a.plot(ks, fq, "o-", color=ORANGE, lw=1.6, ms=4)
     a.plot(ks, rule, "s-", color=BLUE, lw=1.6, ms=4)
