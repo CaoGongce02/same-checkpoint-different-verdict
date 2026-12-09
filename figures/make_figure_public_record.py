@@ -2,13 +2,13 @@
 """Figure 2 of the final version: every public TOFU checkpoint, its full-size distance against how often the
 benchmark passes it when two authors are read.
 
-Reads `results/anchor_arch_replication/public_record_size_cameraready_profile.json` (398 public OpenUnlearning
+Reads `results/public_record_size.json` (398 public OpenUnlearning
 checkpoints for Llama-3.2-1B on forget10, the released NPO checkpoint, ten never-trained seed twins of the reference)
 and draws one point per model: x, the Kolmogorov-Smirnov distance between its truth ratios and the reference's on all
 400 questions; y, the share of the 190 two-author panels on which Forget Quality passes it. The full-size pass line
 (D <= 0.095 at 400 questions) splits the models the benchmark passes in full from those it rejects.
 
-    python3 scripts/make_figure_public_record_cameraready.py
+    python3 figures/make_figure_public_record.py
 """
 from __future__ import annotations
 
@@ -27,7 +27,7 @@ from figure_style import INK, MUTED, BLUE, ORANGE, THRESHOLD, PALE_ORANGE, apply
 
 PROFILE = ROOT / "results/public_record_size.json"
 OUT = ROOT / "figures/fig2_public_record.pdf"
-FULL_LINE = 0.095  # the largest distance Forget Quality passes at 400 questions (EVIDENCE: pass line by size)
+FULL_LINE = 0.095  # the largest distance Forget Quality passes at 400 questions 
 
 
 def outline(live: Path, out: Path) -> None:
@@ -51,7 +51,7 @@ def main() -> int:
     n_pass = sum(1 for f in full if f)
     assert (rejected_most, passed_fail_most, n_rej, n_pass) == (134, 0, 368, 30), (rejected_most, passed_fail_most)
 
-    fig, ax = plt.subplots(figsize=(3.3, 2.05))
+    fig, ax = plt.subplots(figsize=(3.3, 1.75))
     ax.axvspan(FULL_LINE, 1.05, ymin=0.5 / 1.08 + 0.04 / 1.08, ymax=1, color=PALE_ORANGE, lw=0, zorder=0)
     ax.scatter(xs, ys, s=9, color=MUTED, alpha=0.55, lw=0, zorder=2)
     tx = [v["D"] for v in twins.values()]
@@ -76,9 +76,9 @@ def main() -> int:
     ax.set_xticklabels(["0.03", "0.1", "0.3", "1"])
     ax.minorticks_off()
     ax.set_xlabel("distance from the reference, all 20 authors", fontsize=9, color=INK)
-    ax.set_ylabel("share of the 190 pairs\npassed by Forget Quality", fontsize=9, color=INK)
+    ax.set_title("Pairs of authors on which Forget Quality passes", fontsize=9, color=INK, loc="left", pad=6, x=-0.13)
     ax.set_yticks([0, 0.5, 1])
-    ax.set_yticklabels(["0", "half", "all"])
+    ax.set_yticklabels(["none", "half", "all"])
     ax.tick_params(labelsize=9, colors=INK)
     for s in ("top", "right"):
         ax.spines[s].set_visible(False)
