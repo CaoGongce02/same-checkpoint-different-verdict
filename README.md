@@ -1,14 +1,15 @@
 # Same Checkpoint, Different Verdict: An Audit of How Forgetting Is Evaluated
 
 Code and data for the AAAI-27 paper of the same title.
+Paper (extended version with appendices): [arXiv:2612.14433](https://arxiv.org/abs/2612.14433).
 
 Unlearning benchmarks such as TOFU declare that a model has forgotten some data when a statistical test fails to
 tell it apart from a model that never saw the data. The verdict depends on how much of the model's output the test
 reads: TOFU's released NPO checkpoint fails the test when all twenty forget authors are read and passes when almost
 any two are (189 of the 190 pairs). The paper traces this to the benchmarks presuming forgetting whenever a test fails
 to find a difference, and proposes a rule that puts the burden of proof on the claim. This repository holds the
-evaluator that applies the rule, the evaluator outputs it was checked on, and the results behind every number in the
-paper.
+evaluator that applies the rule, the evaluator outputs it was checked on, and the results behind the paper's tables
+and figures.
 
 ## The evaluator
 
@@ -56,7 +57,7 @@ shown forgotten.
 | ranking methods | `ruler_verdicts.json` |
 
 The 162 control models and the remaining evaluator outputs (MUSE, FIUBench, WMDP, retrained checkpoints, trajectories)
-are released separately; see the paper's extended version for the full protocol.
+will be released separately and linked here; the paper's extended version gives the full protocol.
 
 ## Citation
 
